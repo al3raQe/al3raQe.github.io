@@ -2873,6 +2873,24 @@ Author: Ivano Bilenchi <support@ib-soft.net>
 Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
 Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/Icons/iCleaner.png
 
+Package: com.fahd.fahdtelepremium
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 272
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtelepremium.1.0.0.arm64.deb
+Size: 46808
+MD5sum: 4d4f80afea8421dd111c6596a5acb25d
+SHA1: 1bf1048c1ca30e3dbec96bc9363066aa00cbddf0
+SHA256: 3c38ab6d28fc25ac94c6397eab1de8efb96b0832f1b379dcabc8315cfb569c15
+SHA512: dee249851c65e0de174176015490c62bc7e3459f363790e6edfd38b7b49d24cd66d9b6981ae590662f866dc0b8c90d18edc83785e2548db96a222aa975d47d48
+Description: تفعيل اشتراك تيليجرام بريميوم ونايس قرام بريميوم بلس (FahdTele Premium & Nicegram Pro+)
+Name: FahdTelePremium
+Author: Fahd
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
 Package: com.fahd.fahdtiktok
 Architecture: iphoneos-arm64
 Version: 1.2.5
@@ -2938,6 +2956,24 @@ MD5sum: 0f46505b24a032795879da5b14af2703
 SHA1: a0da71fbff90aae2f06e67cbd0a6fe9a02c5e504
 SHA256: 699c3ba271bb0d04e5af5c81a4185ec225d6ff02a141a31582492fbd89369c52
 SHA512: 4d1c70a4e193e86b3141346da2e8c2f8d18d482688fec9a2a427fa7ca78b550c24a0c9f983fb4f8a9ffb140a946ba149ffae2d20f857a1317da0f05adf4e2b95
+Description: أداة FahdTwitter V2 لتطبيق X - حفظ الوسائط والصوتيات، ومنع حذف الخاص، والتخفي الكامل وتخصيص الواجهة.
+Name: FahdTwitter
+Icon: https://iili.io/npVBKJf.png
+Author: Fahd
+
+Package: com.fahd.fahdtwitter
+Architecture: iphoneos-arm64
+Version: 2.0.4
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 9196
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtwitter.2.0.4.arm64.deb
+Size: 2892824
+MD5sum: de06f608b68f3f8fb9d31963ba4e73bf
+SHA1: e2156c888462575da1a8fcc88d7bd717e195b6d3
+SHA256: 3020b74a848d01ccda1e0fb6daecb25dfa05d2d9c640333df30fb19cd12b6bc4
+SHA512: 5bdf3933858edec5399d9e9d8255cf36ff23cd1976bf3c68312c51fba7f95a6d21ce897016b71776545de54e284de89c392d3b3668a7d6f589cfd162327e3d58
 Description: أداة FahdTwitter V2 لتطبيق X - حفظ الوسائط والصوتيات، ومنع حذف الخاص، والتخفي الكامل وتخصيص الواجهة.
 Name: FahdTwitter
 Icon: https://iili.io/npVBKJf.png
