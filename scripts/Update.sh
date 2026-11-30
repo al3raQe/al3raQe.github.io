@@ -35,9 +35,10 @@ for deb in "$BASE_DIR"/*.deb; do
         [ -e "$existing_deb" ] || continue
 
         existing_package=$(dpkg-deb -f "$existing_deb" Package | tr -d '[:space:]')
+        existing_version=$(dpkg-deb -f "$existing_deb" Version | tr -d '[:space:]')
         existing_arch=$(dpkg-deb -f "$existing_deb" Architecture | sed 's/^iphoneos-//' | tr -d '[:space:]')
 
-        if [ "$existing_package" = "$package" ] && [ "$existing_arch" = "$arch" ]; then
+        if [ "$existing_package" = "$package" ] && [ "$existing_version" = "$version" ] && [ "$existing_arch" = "$arch" ]; then
             rm -f -- "$existing_deb"
         fi
     done
