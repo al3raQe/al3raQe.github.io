@@ -27,7 +27,22 @@ for deb in "$BASE_DIR"/*.deb; do
     arch=$(dpkg-deb -f "$deb" Architecture | sed 's/^iphoneos-//' | tr -d '[:space:]')
     new_name="${package}.${version}.${arch}.deb"
     new_path="$BASE_DIR/$arch/$new_name"
-    [ ! -f "$new_path" ] && mv "$deb" "$new_path"
+    ARCH_DIR="$BASE_DIR/$arch"
+    mkdir -p "$ARCH_DIR"
+
+    # Replace any existing version of this package for the same architecture.
+    for existing_deb in "$ARCH_DIR"/*.deb; do
+        [ -e "$existing_deb" ] || continue
+
+        existing_package=$(dpkg-deb -f "$existing_deb" Package | tr -d '[:space:]')
+        existing_arch=$(dpkg-deb -f "$existing_deb" Architecture | sed 's/^iphoneos-//' | tr -d '[:space:]')
+
+        if [ "$existing_package" = "$package" ] && [ "$existing_arch" = "$arch" ]; then
+            rm -f -- "$existing_deb"
+        fi
+    done
+
+    mv "$deb" "$new_path"
 done
 
 # Rename and move packages to the directory matching their Architecture field.
