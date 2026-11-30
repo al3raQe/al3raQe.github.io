@@ -1688,11 +1688,11 @@ Depends: mobilesubstrate, preferenceloader
 Conflicts: com.albrhi.roothide, com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide, com.dvntm.ytmultimate
 Replaces: com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide
 Filename: ./debs/arm64/com.albrhi.1.113.0.arm64.deb
-Size: 1841640
-MD5sum: 39702af8fb0294a7dda1995e65ef8e84
-SHA1: ce60369db6cfae6506142701b51108cab97c4c7a
-SHA256: ad1731282cdd2508eea1500dcf9e320b68709192b0fbd148053ef9f6e1f1b075
-SHA512: e47f3727232f2eb549a731302c11987cea3f286e2e38090be795937799a1241081dfe3cf152cfbe00850612532df254d1ba658a0605de2c3f6fa4c607565fec0
+Size: 1841700
+MD5sum: 2cd6e40770e86ce073c73f13af3b80d2
+SHA1: 11b694f6a5bec7244ae3748fcb5bef6b22fb891f
+SHA256: 15f6e49c4641837d75959c6f2b3056c147ed74d899ff9d2d41c9e81d5c813478
+SHA512: ce3e42f5c74b7c7d971fabb1eca05f214685fbe68c098389c3311a684a74686b1c2d77dba3eb08f03e401e73e4a1dd8537c792e602aa827072f76f9aaae4204e
 Homepage: https://github.com/ibrahim2100/albrhi-repo
 Description: One tweak for Instagram, YouTube, X and TikTok, switched per app from Settings.
  .
@@ -2987,11 +2987,11 @@ Maintainer: Fahd
 Installed-Size: 7896
 Depends: mobilesubstrate
 Filename: ./debs/arm64/com.fahd.fahdyout.2.0.0.arm64.deb
-Size: 2108562
-MD5sum: 1ba06fd80e35d5f75849eb1d55e2327e
-SHA1: 5b6bcddaa83b9d1375799104958e7c6c1a821b6f
-SHA256: 7cdd8dfa08e83fa6d36cd75620a45a31b2aa680a817710585136c85237d6161c
-SHA512: 3cbc91b1c8c0514c415b0f1d75ae5a548a2c57ce87ffe33a5273a7f4bcc7a8921a6985b1d680e9d4e6498acc13edd8d277e62a8e68fcc16585acda55be28f8ad
+Size: 2336806
+MD5sum: dfea48e302dd67bc4b831d24bef9eb38
+SHA1: 8d789d6730168d7033e66211dc65894342ee8103
+SHA256: 8def8bad7720d0f0aec7f0e115a1ab4b43b01594c96863d0ff00843230342dd9
+SHA512: 18a0cdd9e07142aedaff51a018869d2ab2dfc8043026e9982a86fb4dfd4723dd36f234784f4178cd80fff78815ab581fdc99ac952af7737fdcf49d9bdda08a85
 Description: أداة FahdYouT V2 لتطبيق يوتيوب - تحميل مقاطع الفيديو والصوتيات، وحظر الإعلانات، والتشغيل في الخلفية وصورة داخل صورة PiP.
 Name: FahdYouT
 Icon: https://iili.io/npWTwJt.png
