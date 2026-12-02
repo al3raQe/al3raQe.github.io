@@ -2979,6 +2979,24 @@ Name: FahdTwitter
 Icon: https://iili.io/npVBKJf.png
 Author: Fahd
 
+Package: com.fahd.fahdtwitter
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 10736
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtwitter.3.0.0.arm64.deb
+Size: 2993836
+MD5sum: e56de769c3afa7c0773953591e859745
+SHA1: 5cfbe5a7e78e565816a370da5af5505871128bdc
+SHA256: 7d1de1530cf84af99cb07f64fa4aa7a373a289f984a90bc2f96066dcd2e2edd0
+SHA512: 28ab2c7f9848146e5928f027a267813a11eec63d6ec39bba5ec8ea2b283f20d542ddd85b0dbaba9f7f562dbaeb5f1344ba4df619b0b0b94bed18c0c48e108bc7
+Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
+Name: FahdTwitter
+Icon: https://iili.io/oBDsq2j.png
+Author: Fahd
+
 Package: com.fahd.fahdyout
 Architecture: iphoneos-arm64
 Version: 2.0.0
