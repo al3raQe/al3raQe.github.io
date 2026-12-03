@@ -1405,25 +1405,6 @@ Icon: file:///var/jb/Library/Application Support/iQFace.bundle/icon.png
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm64
-Version: 1.2-20260925.105721
-Section: Tweaks
-Maintainer: 7md
-Installed-Size: 2564
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.7md.iqgram.1.2-20260925.105721.arm64.deb
-Size: 10821428
-MD5sum: 60239c3e006a9cdcac4a9cb1b1da6b3d
-SHA1: d5d48dabfb7d579618390232dedfc462a0decf96
-SHA256: aab054a7c6d22c9d4be089679c2605e97880b504aa6b44e67b36f3044ed2b8ba
-SHA512: eaef5aa6e844d4af5f0f74487ee7887dc0a4f5601d1d09890e0564341b974485d133288abdd708831d6e207f32ccf00a29e1749858f73baf36a833cc08493a2c
-Homepage: https://t.me/r71il
-Description: best Tweak for Instagram
-Name: iQGram
-Author: 7md
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.7md.iqgram
-Architecture: iphoneos-arm64
 Version: 1.2-20260925.105812
 Section: Tweaks
 Maintainer: 7md
@@ -1435,25 +1416,6 @@ MD5sum: 16a0bbdea08505fd393600d15578ec9c
 SHA1: 4fe2de41374c4a2cdbad29573051f91650f91033
 SHA256: cbfee1977714d7ba928529f1b54b8007d3d73a9e844a36642b0cf02d548cb060
 SHA512: adda2c3ecf0205b26af642f4eeaf7b1cb90df812ddb7af7a23d760b86f95077ba64d22a14d2f8418f15ff16fa675283e2fcb2e2b0ceba8a1ba6928f2dd3b36b6
-Homepage: https://t.me/r71il
-Description: best Tweak for Instagram
-Name: iQGram
-Author: 7md
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.7md.iqgram
-Architecture: iphoneos-arm64
-Version: 1.3-20261104.010541
-Section: Tweaks
-Maintainer: 7md
-Installed-Size: 2756
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.7md.iqgram.1.3-20261104.010541.arm64.deb
-Size: 10874400
-MD5sum: 7c210d9597592a1c9553108f86695887
-SHA1: 7af0f3f878c1b840617176554f7b633593ad6638
-SHA256: 4061d5a4fa1877cd4015eef8a6e87cd375a9a4fa7d408a6aa47d7eddddd30306
-SHA512: d7a162d2199beae3f2605a6d64d5ce7c66d1d329cbbc8ff2cecbeee1d6c351a4c923ad1cfc2b7f1022c1b9e49bfda1164a525d46c751c8cdc47285a4240f8d5c
 Homepage: https://t.me/r71il
 Description: best Tweak for Instagram
 Name: iQGram
@@ -2893,23 +2855,6 @@ Icon: https://al3raqe.github.io/photo/al3raQe.png
 
 Package: com.fahd.fahdtiktok
 Architecture: iphoneos-arm64
-Version: 1.2.5
-Section: Tweaks
-Maintainer: Fahd
-Installed-Size: 1180
-Filename: ./debs/arm64/com.fahd.fahdtiktok.1.2.5.arm64.deb
-Size: 236202
-MD5sum: df4952beb353fb8ebb38bea3a1eeac69
-SHA1: 21e247e69d026863972c06b903e33958bbf31f45
-SHA256: 6393116cbc05f18221abf5285240d6cbcc619e12a86529b6fbc5a9f511bc1dac
-SHA512: 7af8235556eaaf84ddd9f6f131850330f8c85bcffd0b8cc989b89e47e96b5127564bc599f23c6e35a6dfad47bd26bff44bd821f62df64cdb4da6187586fc6dbf
-Description: A premium TikTok downloader tweak with iOS 26 style UI.
-Name: TikTok Fahd Downloader
-Author: Fahd
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.fahd.fahdtiktok
-Architecture: iphoneos-arm64
 Version: 1.2.6
 Section: Tweaks
 Maintainer: Fahd
@@ -2941,24 +2886,6 @@ SHA512: edb82977d7f03be9373882a32ef8ae07217f13e42cc07bf39d83c21fa6eafda72ef5e1a7
 Description: أداة FahdTikTok V2 لتطبيق تيك توك - حفظ الوسائط بدون علامة مائية، والتخفي الكامل، وإزالة الإعلانات والتمرير التلقائي.
 Name: FahdTikTok
 Icon: https://iili.io/npVYPcl.png
-Author: Fahd
-
-Package: com.fahd.fahdtwitter
-Architecture: iphoneos-arm64
-Version: 2.0.0
-Section: Tweaks
-Maintainer: Fahd
-Installed-Size: 8916
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.fahd.fahdtwitter.2.0.0.arm64.deb
-Size: 2548408
-MD5sum: 0f46505b24a032795879da5b14af2703
-SHA1: a0da71fbff90aae2f06e67cbd0a6fe9a02c5e504
-SHA256: 699c3ba271bb0d04e5af5c81a4185ec225d6ff02a141a31582492fbd89369c52
-SHA512: 4d1c70a4e193e86b3141346da2e8c2f8d18d482688fec9a2a427fa7ca78b550c24a0c9f983fb4f8a9ffb140a946ba149ffae2d20f857a1317da0f05adf4e2b95
-Description: أداة FahdTwitter V2 لتطبيق X - حفظ الوسائط والصوتيات، ومنع حذف الخاص، والتخفي الكامل وتخصيص الواجهة.
-Name: FahdTwitter
-Icon: https://iili.io/npVBKJf.png
 Author: Fahd
 
 Package: com.fahd.fahdtwitter
@@ -3014,60 +2941,6 @@ Description: أداة FahdYouT V2 لتطبيق يوتيوب - تحميل مقا�
 Name: FahdYouT
 Icon: https://iili.io/npWTwJt.png
 Author: Fahd
-
-Package: com.fahd.twitterdownloader
-Architecture: iphoneos-arm64
-Version: 1.3.1
-Section: Tweaks
-Maintainer: Fahd
-Installed-Size: 8068
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.fahd.twitterdownloader.1.3.1.arm64.deb
-Size: 1792632
-MD5sum: 76632e37e8457ba44abff4f3005c4ea2
-SHA1: 95b6821e8d017e975358c12792ab0d00884ac1d4
-SHA256: b533c21632b0eb1fc03dcf2469182b62ee2cdb0f04cc2db9ac3e2a791141f073
-SHA512: 347baa24c7fda315758cb795730abaa1887dc15a8472b87466c37bbbe37b0d62de2d4bd53fd3490e2c64eb4747f9adc9a0f6f864e46e2ed5a7f5aae4e4b75787
-Description: A premium Twitter/X tweak with modern glassmorphic UI.
-Name: FahdTwitter
-Author: Fahd
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.fahd.twitterdownloader
-Architecture: iphoneos-arm64
-Version: 1.3.3
-Section: Tweaks
-Maintainer: Fahd
-Installed-Size: 8068
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.fahd.twitterdownloader.1.3.3.arm64.deb
-Size: 1795996
-MD5sum: ad0c8410465a510a60dc4b3fc41d454e
-SHA1: aa055ec2ba58d25a6e78842a56a8127ea93a0e95
-SHA256: 6e1f5742c92e22172346dd1dc2df1129d83499d5003ab04932c9885240b670fb
-SHA512: 580c2ddc006cc2cb2f5d067694876ffd491e8c824d562e677a46974ab5abe44d65c2f764716e22834bd501f2a9730925edd21c17b3a56aca3598b6ab420decdf
-Description: A premium Twitter/X tweak with modern glassmorphic UI.
-Name: FahdTwitter
-Author: Fahd
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.fahid.fahdyout
-Architecture: iphoneos-arm64
-Version: 1.2.8
-Section: Tweaks
-Maintainer: Fahid Alsubaie
-Installed-Size: 6780
-Depends: mobilesubstrate
-Filename: ./debs/arm64/com.fahid.fahdyout.1.2.8.arm64.deb
-Size: 1400050
-MD5sum: fe329e8bd3432f40ef32b459d0f44889
-SHA1: 95a043c1f16cbfa253a0fb620f0d6f8f8786b4dc
-SHA256: d8d161f9e00efab1c1fc0b67a4f71dcef2730843594de3d956199873410afb89
-SHA512: 960c6cd54e485e15cb3d1a16739a6766bcee918f467b87a5f46c6fb643c2638f929b7723dca17df017617be039d8db717aae7f42179fa33a3889ea12f0a20a91
-Description: YouTube tweak with advanced features and downloads
-Name: FahdYouT
-Author: Fahid Alsubaie
-Icon: https://al3raqe.github.io/photo/al3raQe.png
 
 Package: com.fahid.fahdyout
 Architecture: iphoneos-arm64
@@ -3737,26 +3610,6 @@ Name: YouTube Legacy
 Author: PoomSmart
 Depiction: https://poomsmart.github.io/repo/depictions/ytlegacy.html
 SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/ytlegacy.json
-Icon: https://al3raqe.github.io/photo/al3raQe.png
-
-Package: com.ps.ytx
-Architecture: iphoneos-arm64
-Version: 1.7.17
-Section: Tweaks
-Maintainer: PoomSmart
-Installed-Size: 72
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.ps.ytabgoodies
-Filename: ./debs/arm64/com.ps.ytx.1.7.17.arm64.deb
-Size: 5766
-MD5sum: d20ee9e09d763f48f8ad70896574a19c
-SHA1: 4de527f98a2173538f9b255e78e902de360dcf69
-SHA256: a74093ed182d756dd4aa4d61ff0825a697f24d44da3c20041fee93f4284c9500
-SHA512: d32ba442273822cea70b6f3d3b709fbdeb818b65e371daabd2a63c895b8a212200acb71bef74340937fe492766625ce44e49eeccd31ad4546a1cfe07cf010b4a
-Description: A YouTube improvement tweak.
-Name: YouTube X
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/ytx.html
-SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/ytx.json
 Icon: https://al3raqe.github.io/photo/al3raQe.png
 
 Package: com.ps.ytx
