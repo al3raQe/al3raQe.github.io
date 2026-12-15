@@ -39,6 +39,25 @@ Name: IPA Ranger
 Author: 0xkuj
 Icon: https://al3raqe.github.io/photo/al3raQe.png
 
+Package: com.7md.iqface
+Architecture: iphoneos-arm
+Version: 1.2-20260925.111950
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 15564
+Depends: mobilesubstrate
+Filename: ./debs/arm/com.7md.iqface.1.2-20260925.111950.arm.deb
+Size: 6570594
+MD5sum: e12d068d0703e23944499dbc5435e2ae
+SHA1: b1517780edf73d46f0864d5195310178786c423d
+SHA256: 70d6fd3e9afb2de698c582d0dc8082f439466aefca50a060936f12a36ac1c18c
+SHA512: 44f49ec4d4956040b714d6818716012d54df43f8851676af5a2e7b056e2dde3ecbeac2c1230f15f2591e4016b270272c0502f9c801956f42c83d40bf2a2039d8
+Homepage: https://t.me/r71il
+Description: best Tweak for Facebook
+Name: iQFace
+Author: 7md
+Icon: file:///Library/Application Support/iQFace.bundle/icon.png
+
 Package: com.7md.iqtelegram
 Architecture: iphoneos-arm
 Version: 1.5
@@ -52,6 +71,25 @@ MD5sum: 6ac5c94a56c0229c7578f76d3d84fd1e
 SHA1: c60d0091623bf81a2fa07f864d04485c051f13be
 SHA256: 67b83775b09d6f0faf03d50259dc99df9bb1b3ff5089a60c1c0045541003f2dc
 SHA512: 3465bdbe1ad971ed7839e2d45a6b3eef727d3ce9813ecaf4ccf5c74d4654c85adcac6861a79650411a0ed3289340785bd3029bce9bff97615d136878ba7ef3ef
+Homepage: https://t.me/r71il
+Description: best Tweak for Telegram
+Name: iQTele
+Author: 7md
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
+Package: com.7md.iqtelegram
+Architecture: iphoneos-arm
+Version: 1.6
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2156
+Depends: mobilesubstrate
+Filename: ./debs/arm/com.7md.iqtelegram.1.6.arm.deb
+Size: 897656
+MD5sum: 9843e69cba098bb891d6b2e17b381484
+SHA1: 9dfe060214e1318c91442396ec50a7264562a08e
+SHA256: 95ec07a630dfab485a2bc5ec5a81a6304a5d061810dc113a5f3824ca4263f756
+SHA512: 82cb4e8e045c18a255d39655e3b1f1503d0a24de3473d1e10b2ea947e776a3a17be68a63f89f23e434bd9384c88c2c37da8462fbcf34d3409b4f39d0a82444a0
 Homepage: https://t.me/r71il
 Description: best Tweak for Telegram
 Name: iQTele
@@ -1392,11 +1430,11 @@ Maintainer: 7md
 Installed-Size: 15564
 Depends: mobilesubstrate
 Filename: ./debs/arm64/com.7md.iqface.1.2-20260925.111919.arm64.deb
-Size: 6571014
-MD5sum: b6ce8cfcfffeb7a9dda570c97d04b429
-SHA1: 340c4d6b3a1d19e7d563b79269e3ecf5eadb16e1
-SHA256: a28fb367aa5bed8884d04c6a667815bf22eee1bcf6dcfac64a74d90b16e8fc9f
-SHA512: dd6b5def6f3a3dac9ec80ae1b078af230647a4e717098ded5266090835c3c6f1b4d987e00d4611b7441788692e46089376bc8763ef34650e117be59ce37d6af1
+Size: 6571030
+MD5sum: 8d105ce340fa7ae55c2e2d3bf1d47c80
+SHA1: cebe45d6e33f72d4444da71c8490ef7bdf4368ad
+SHA256: de6089e28cfea63411cce8a8723a3fe8cc8f4f5ccfdfdf515b1c6c8ab3d8ed04
+SHA512: cdfbc187283de66bd159e017f6d25dc7e93ba5d81117a44f4ace3ae43512da882075d7173e16751e4429358d6e42f477c08341b2396d1503ac2a39a0e6ff2385
 Homepage: https://t.me/r71il
 Description: best Tweak for Facebook
 Name: iQFace
@@ -1424,17 +1462,36 @@ Icon: https://al3raqe.github.io/photo/al3raQe.png
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm64
+Version: 1.3-20261104.010541
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2756
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.7md.iqgram.1.3-20261104.010541.arm64.deb
+Size: 10874380
+MD5sum: d6d4bc6a57280397db03896d48991982
+SHA1: 7c7e2917ce8b85b6517f2c06ae4293423c33adee
+SHA256: 966fd294571941817296fecfdd53b10eafc1a07a65299f2be8050ce64ac25c8e
+SHA512: 9f6a3310479ef5968ff8ef599c4c52dd5ba99f8b7c511944833836efc803ae98ebfe9714d19c2c3a37f8ca14517466b6bd9be0b2157ce5cc98928fd8ad178b32
+Homepage: https://t.me/r71il
+Description: best Tweak for Instagram
+Name: iQGram
+Author: 7md
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
+Package: com.7md.iqgram
+Architecture: iphoneos-arm64
 Version: 1.3-20261104.010731
 Section: Tweaks
 Maintainer: 7md
 Installed-Size: 2756
 Depends: mobilesubstrate
 Filename: ./debs/arm64/com.7md.iqgram.1.3-20261104.010731.arm64.deb
-Size: 10874910
-MD5sum: 7c84bf6ff8098d25a3f91d35adf28d1c
-SHA1: 55db7a3fea2c5adde9e5f9eaab0f3b3bb23480bf
-SHA256: 66b0f7341f2222a0bfb2e4c9941d79d6ee3434c22429784f3df68f8239a18beb
-SHA512: fccda5671251c37bde88116d2294606d6b24c754d6573b6dc57d46cbc682a35b262d8eededd9ab477334e164b6db6dabc7901fb8841bcc8b575e35b5e4dbeb40
+Size: 10875130
+MD5sum: 4bbd925376939ec28a5db5d472344a37
+SHA1: 2168ba84f34a5469f6b78e6c6d6220028061ecef
+SHA256: 9a60195382105ba8ad775dd84abbdbccafeb2d76af3b91cd96b5194aa38ba8fc
+SHA512: ca9560f6c7660e408ca35e978c229847b5ab1f747ba1f3fec9fade05413c616fa5ecef75c00e3c281a023bdf93475475b9d3fabef17a755176ae7e92017d6805
 Homepage: https://t.me/r71il
 Description: best Tweak for Instagram
 Name: iQGram
@@ -1454,6 +1511,25 @@ MD5sum: 649014222fa08116ac7d711a951f69db
 SHA1: 683fcc9155c146a8305d215cb63a35942b748111
 SHA256: b23680f78dcb6f66c463d216168a7709454a469e3eb89e7ed427492a88fa3c75
 SHA512: 39e66d418be9eda20c664997c343949aa53e25834022f21019bb610ebd1ad6db54dbefd86bfbcdd8fadb02d26965daf3dd35b22fb694dce1e500b55bea7aaee0
+Homepage: https://t.me/r71il
+Description: best Tweak for Telegram
+Name: iQTele
+Author: 7md
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
+Package: com.7md.iqtelegram
+Architecture: iphoneos-arm64
+Version: 1.6
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2156
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.7md.iqtelegram.1.6.arm64.deb
+Size: 897578
+MD5sum: 5ac1eb4af2a3aa833cc781fe7de0b2c5
+SHA1: 461665c1d533c038dd8ec6edfa35bfa482d1d290
+SHA256: 280110cc431b1e7994ce0ac8a6c927086bb0da38c3d3750d99dd850a58461cf0
+SHA512: 6e0e88ecd0bf3cd4453130485b0f22aa9e8fae33b39e5432caebcbf0195227ffad13a2f9061e0bcf959d37b3b7f68e60c02a945401c307448dfb6152061893f2
 Homepage: https://t.me/r71il
 Description: best Tweak for Telegram
 Name: iQTele
@@ -2380,6 +2456,24 @@ Name: MSGPlusX
 Author: DeNsor
 Icon: https://al3raqe.github.io/photo/al3raQe.png
 
+Package: com.den.power
+Architecture: iphoneos-arm64
+Version: 1.0-65
+Section: Control Center (Modules)
+Maintainer: MrDeNsor
+Installed-Size: 752
+Depends: com.opa334.ccsupport
+Filename: ./debs/arm64/com.den.power.1.0-65.arm64.deb
+Size: 401714
+MD5sum: 655dc4fe924b3c2cfe2b12a3eaf5f1c8
+SHA1: c96d5b8e2af305af0083eba550026015ab1c9fd3
+SHA256: 7da9c60f323ea75472b86af4efcdd31587fd5ea93a518dc969aa6cc556791417
+SHA512: a5f7f9a496aa39f1423ba80e042cf4512dc596333b66c24a6251f93c7d06af3d62c47a75339d9c1a4f48b0799aa88ed794afce48f925d70957df5c97ce1edcb2
+Description: Instantly launch Instagram from your Control Center with just one tap.
+Name: IGFormatCC
+Author: MrDeNsor
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
 Package: com.den.quickvpn
 Architecture: iphoneos-arm64
 Version: 1.0-6+debug
@@ -2843,11 +2937,11 @@ Maintainer: Fahd
 Installed-Size: 272
 Depends: mobilesubstrate
 Filename: ./debs/arm64/com.fahd.fahdtelepremium.1.0.0.arm64.deb
-Size: 46808
-MD5sum: 4d4f80afea8421dd111c6596a5acb25d
-SHA1: 1bf1048c1ca30e3dbec96bc9363066aa00cbddf0
-SHA256: 3c38ab6d28fc25ac94c6397eab1de8efb96b0832f1b379dcabc8315cfb569c15
-SHA512: dee249851c65e0de174176015490c62bc7e3459f363790e6edfd38b7b49d24cd66d9b6981ae590662f866dc0b8c90d18edc83785e2548db96a222aa975d47d48
+Size: 46810
+MD5sum: baf6ec09d17b162a7d17227fa3cdaee0
+SHA1: ca633d83b3a0e6bf213c23c19319867ed3ce2c75
+SHA256: b6e5bc7ac4baa30606228d375035683aeb3fa71b9cdacb9c426f005a6ee00029
+SHA512: 03afdbd6edfcd236338057cc13b072c67a0294a423d5c36890a5962a3098c8af721aecd4e8bedf3eb42f8eac575328f3a08f8d95c22cccf2d557ff1400f929aa
 Description: تفعيل اشتراك تيليجرام بريميوم ونايس قرام بريميوم بلس (FahdTele Premium & Nicegram Pro+)
 Name: FahdTelePremium
 Author: Fahd
@@ -2888,6 +2982,24 @@ Name: FahdTikTok
 Icon: https://iili.io/npVYPcl.png
 Author: Fahd
 
+Package: com.fahd.fahdtiktok
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 2360
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtiktok.3.0.0.arm64.deb
+Size: 1141792
+MD5sum: b4ceb00d8dca2f6fe6bd4d41939aec77
+SHA1: 4d1ee3fde4715e035d20e9f455fd2be9b626e27f
+SHA256: 47d1d8183e8778b407990733fa42a0da2a9e1d725d248e70c43eb7e6af3ac4f4
+SHA512: c9d36a066c9dad38ad343b7937bf79daa09df38c2dee40bbe69df39e6b7660c2ddbc443417ed5f5d1dbc9a244b706b335b68f79d87410672d31beb2e8f64f864
+Description: أداة FahdTikTok V3 لتطبيق تيك توك - حفظ الوسائط بدون علامة مائية، والتخفي الكامل، وإزالة الإعلانات والتمرير التلقائي.
+Name: FahdTikTok
+Icon: https://iili.io/oIovC8J.jpg
+Author: Fahd
+
 Package: com.fahd.fahdtwitter
 Architecture: iphoneos-arm64
 Version: 2.0.4
@@ -2914,11 +3026,11 @@ Maintainer: Fahd
 Installed-Size: 10736
 Depends: mobilesubstrate
 Filename: ./debs/arm64/com.fahd.fahdtwitter.3.0.0.arm64.deb
-Size: 2993836
-MD5sum: e56de769c3afa7c0773953591e859745
-SHA1: 5cfbe5a7e78e565816a370da5af5505871128bdc
-SHA256: 7d1de1530cf84af99cb07f64fa4aa7a373a289f984a90bc2f96066dcd2e2edd0
-SHA512: 28ab2c7f9848146e5928f027a267813a11eec63d6ec39bba5ec8ea2b283f20d542ddd85b0dbaba9f7f562dbaeb5f1344ba4df619b0b0b94bed18c0c48e108bc7
+Size: 2993848
+MD5sum: b497fc6a9751d001f727c1893d712abd
+SHA1: 8cc104e250d653e636150fd3e5c02439625ad5cc
+SHA256: 09dbab100f6a294a5a90a1154fae14582d98a620c670176e00b0e48999305999
+SHA512: f14f66693666406b417c7c4cd5520efefa4c7d88908ba0d9c2066fd5421e0d6894177710522c6d952ab1d70d2d72e8a7826d84f89fddeeb68403bb02a66bdcb7
 Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
 Name: FahdTwitter
 Icon: https://iili.io/oBDsq2j.png
@@ -2940,6 +3052,24 @@ SHA512: 18a0cdd9e07142aedaff51a018869d2ab2dfc8043026e9982a86fb4dfd4723dd36f23478
 Description: أداة FahdYouT V2 لتطبيق يوتيوب - تحميل مقاطع الفيديو والصوتيات، وحظر الإعلانات، والتشغيل في الخلفية وصورة داخل صورة PiP.
 Name: FahdYouT
 Icon: https://iili.io/npWTwJt.png
+Author: Fahd
+
+Package: com.fahd.fahdyout
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 7460
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdyout.3.0.0.arm64.deb
+Size: 2494908
+MD5sum: 1e6dfdc0fc6613b453d26e949436cf4a
+SHA1: a9f60cff0d337c3e49aadf5a9ef93c477c8b1dc8
+SHA256: 625ed43a8e446edb0af56f45f889be8a43bb6ce776c2fca7da98869fd6c9b12a
+SHA512: c649f508488ebcdad7798cd1c0c34f69fafb60593461cbdb217bab9d009e25a0912dacc2340e4dfc99fd4fcfc6e1fad20784b8852e0d34ca1cc26b68d85caaba
+Description: أداة FahdYouT V3 لتطبيق يوتيوب - تحميل مقاطع الفيديو والصوتيات، وحظر الإعلانات، والتشغيل في الخلفية وصورة داخل صورة PiP.
+Name: FahdYouT
+Icon: https://iili.io/oTChsiN.jpg
 Author: Fahd
 
 Package: com.fahid.fahdyout
