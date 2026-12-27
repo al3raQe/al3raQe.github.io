@@ -2872,6 +2872,78 @@ Author: Ivano Bilenchi <support@ib-soft.net>
 Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
 Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/Icons/iCleaner.png
 
+Package: com.fahd.fahdtelepremium
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 272
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtelepremium.1.0.0.arm64.deb
+Size: 41534
+MD5sum: 4694051b831cfdfdb140e91dfaed627d
+SHA1: d53a6d1958cca76f7c07df810bc9f7d70bb83325
+SHA256: 8af63330e18acaf962b823721b1e2fbe5d140647388b8ddfb62aaf5ae773e4d1
+SHA512: 03c4393305733bca5eb9761f7dd29e49f6cbe45d88188cfbc6f5fa17b29b60d5119aec8c99734c3afc42102ac8b0ce4576151ae087e85b7c7e52ad20fdb17799
+Description: تفعيل اشتراك تيليجرام بريميوم ونايس قرام بريميوم بلس (FahdTele Premium & Nicegram Pro+)
+Name: FahdTelePremium
+Author: Fahd
+Icon: https://al3raqe.github.io/photo/al3raQe.png
+
+Package: com.fahd.fahdtiktok
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 2360
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtiktok.3.0.0.arm64.deb
+Size: 1092306
+MD5sum: bb5bac2313fe38b525aa7ccf20022904
+SHA1: 36c8177c89217d76ebcd6952c0e8236337ae08b4
+SHA256: ce2e2d80866bf9dd3c74c1e452addf7d4745dc64bbcac02f9dcc57b7c1897541
+SHA512: 2f5cefedab6164b786d094539c5a7654ee94601cca2af6695dc0b115b31c5f4ad46f5b84e4cdde8dee85e7247de52c01879d102ddd887b304ed777b3f85da78b
+Description: أداة FahdTikTok V3 لتطبيق تيك توك - حفظ الوسائط بدون علامة مائية، والتخفي الكامل، وإزالة الإعلانات والتمرير التلقائي.
+Name: FahdTikTok
+Icon: https://iili.io/oIovC8J.jpg
+Author: Fahd
+
+Package: com.fahd.fahdtwitter
+Architecture: iphoneos-arm64
+Version: 3.0.3
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 10916
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdtwitter.3.0.3.arm64.deb
+Size: 2738628
+MD5sum: 4a045e7bea6ab8ca393bbea3dc88329d
+SHA1: 539669083c99831f5657aded0ef7706105378f95
+SHA256: 9e3f95932c85cddaa6e02beec185f6ef7b25b3965d786c203b4388508e00001f
+SHA512: 6d9abdde7ce14d8eeace1178c9a8b62f825058fa2d9636165b8da5d0f084befe1bab4d8639ca294aaac2b9d180d978f55b196ceefd0458e25e06f3f832a82634
+Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
+Name: FahdTwitter
+Icon: https://iili.io/oBDsq2j.png
+Author: Fahd
+
+Package: com.fahd.fahdyout
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 7460
+Depends: mobilesubstrate
+Filename: ./debs/arm64/com.fahd.fahdyout.3.0.0.arm64.deb
+Size: 2264806
+MD5sum: 49a37eacf5aa8b5faf529dcbc506ce0d
+SHA1: 3e9e0c9914d3bf227bac66011fe623ec77a4c75a
+SHA256: 553a99643acaead204acb284185603dc7170f60021d673d84b2a437bea6ab243
+SHA512: be4a90620aafb787cfcccaf6e47ea72b40caabf1fbf02394a87714b5bb98dff5efc2b904df8a55c4c0c58b5c12787c9b0c3871615aba215dc5e718af17f44a10
+Description: أداة FahdYouT V3 لتطبيق يوتيوب - تحميل مقاطع الفيديو والصوتيات، وحظر الإعلانات، والتشغيل في الخلفية وصورة داخل صورة PiP.
+Name: FahdYouT
+Icon: https://iili.io/oTChsiN.jpg
+Author: Fahd
+
 Package: com.fouadraheb.regram
 Architecture: iphoneos-arm64
 Version: 1.0.34
